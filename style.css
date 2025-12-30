@@ -1,0 +1,98 @@
+
+
+ /* -------- Global -------- */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* -------- Heading -------- */
+#main-heading {
+  text-align: center;
+  color: #2c3e50;
+  margin-top: 30px;
+  letter-spacing: 1px;
+}
+
+/* -------- Main Card -------- */
+.grid-container {
+  display: grid;
+  grid-template-columns: 220px 150px 120px;
+  column-gap: 12px;
+  row-gap: 12px;
+  align-items: center;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 550px;
+  margin: 20px auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* -------- Inputs -------- */
+#todo-input,
+#todo-date {
+  font-size: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+#todo-input:focus,
+#todo-date:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 5px rgba(108, 99, 255, 0.5);
+}
+
+/* -------- Add Button -------- */
+.btn-todo {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 0;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+}
+
+.btn-todo:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  opacity: 0.95;
+}
+
+/* -------- Todo List -------- */
+.todo-container {
+  margin-top: 10px;
+}
+
+/* -------- Todo Items -------- */
+.todo-container span {
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* -------- Delete Button -------- */
+.btn-delete {
+  background: linear-gradient(135deg, #ff4b2b, #ff416c);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 0;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-delete:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
